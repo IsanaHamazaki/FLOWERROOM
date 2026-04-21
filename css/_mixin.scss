@@ -1,0 +1,14 @@
+@use "variable" as v;
+
+@mixin button-style {
+    width: 179px;
+    height: 43px;
+    border-radius: 100px;
+    border: 1px solid $main-color;
+    background-color: #fff;
+    color: $main-color;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+    cursor: pointer;
+}
